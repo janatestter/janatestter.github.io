@@ -1,0 +1,5 @@
+﻿User-agent: *
+Disallow: /*.exe$
+Disallow: /*.zip$
+Host: https://janatestter.github.io 
+Sitemap: https://janatestter.github.io/Sitemap.xml 
